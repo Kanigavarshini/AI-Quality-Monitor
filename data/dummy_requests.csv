@@ -1,0 +1,1001 @@
+request_id,timestamp,model,user_prompt,response,latency_ms,input_tokens,output_tokens,total_tokens,cost,success,status
+REQ00001,2026-11-20 20:27:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",3053,268,98,366,0.00464,True,success
+REQ00002,2026-11-27 00:28:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,921,620,279,899,0.01178,True,success
+REQ00003,2026-11-12 03:30:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1444,422,151,573,0.00724,True,success
+REQ00004,2026-11-25 15:37:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2006,547,129,676,0.00805,True,success
+REQ00005,2026-11-25 03:19:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1008,135,183,318,0.00501,True,success
+REQ00006,2026-11-24 22:43:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1182,464,141,605,0.00746,True,success
+REQ00007,2026-11-13 23:29:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2359,318,235,553,0.00788,True,success
+REQ00008,2026-11-25 09:21:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1683,393,75,468,0.00543,True,success
+REQ00009,2026-11-25 23:22:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1086,632,236,868,0.01104,True,success
+REQ00010,2026-11-12 17:45:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,747,325,241,566,0.00807,True,success
+REQ00011,2026-11-13 16:51:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2087,487,193,680,0.00873,True,success
+REQ00012,2026-11-16 09:28:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2016,574,153,727,0.0088,True,success
+REQ00013,2026-11-10 23:39:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",780,654,227,881,0.01108,True,success
+REQ00014,2026-11-26 16:29:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1410,363,219,582,0.00801,True,success
+REQ00015,2026-11-12 04:40:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2814,626,233,859,0.01092,True,success
+REQ00016,2026-12-03 08:25:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,837,641,58,699,0.00757,True,success
+REQ00017,2026-11-07 04:41:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1018,116,175,291,0.00466,True,success
+REQ00018,2026-11-24 08:56:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1529,394,254,648,0.00902,True,success
+REQ00019,2026-11-28 22:47:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,947,431,190,621,0.00811,False,retrieval_error
+REQ00020,2026-11-19 11:32:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1021,638,162,800,0.00962,True,success
+REQ00021,2026-11-09 15:25:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1900,687,164,851,0.01015,True,success
+REQ00022,2026-11-08 15:15:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,947,364,273,637,0.0091,True,success
+REQ00023,2026-11-08 15:56:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2948,320,286,606,0.00892,True,success
+REQ00024,2026-11-24 07:22:07,gpt-model-b,How can I update my account details?,Go to account settings and select the password reset option to reset your password.,1275,598,176,774,0.0095,True,success
+REQ00025,2026-11-22 10:04:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1818,614,265,879,0.01144,True,success
+REQ00026,2026-12-04 03:06:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1429,101,144,245,0.00389,True,success
+REQ00027,2026-11-08 04:21:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2729,700,206,906,0.01112,True,success
+REQ00028,2026-11-22 14:34:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",771,242,68,310,0.00378,True,success
+REQ00029,2026-11-17 12:07:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2163,661,202,863,0.01065,True,success
+REQ00030,2026-11-20 10:39:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,7269,407,277,684,0.00961,True,success
+REQ00031,2026-11-09 17:51:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1887,409,62,471,0.00533,True,success
+REQ00032,2026-11-25 20:51:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2840,240,206,446,0.00652,True,success
+REQ00033,2026-11-20 12:14:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,7563,542,266,808,0.01074,True,success
+REQ00034,2026-11-25 11:04:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1731,283,269,552,0.00821,True,success
+REQ00035,2026-11-17 23:15:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1265,189,151,340,0.00491,True,success
+REQ00036,2026-11-08 16:51:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",828,200,93,293,0.00386,True,success
+REQ00037,2026-11-17 19:49:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,778,302,121,423,0.00544,True,success
+REQ00038,2026-11-11 08:23:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1148,631,290,921,0.01211,True,success
+REQ00039,2026-11-27 00:33:07,gpt-model-b,How can I track my order?,"If your payment failed, please verify your payment details and try again.",2219,566,116,682,0.00798,True,success
+REQ00040,2026-12-04 00:44:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1952,271,285,556,0.00841,True,success
+REQ00041,2026-11-20 20:55:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1464,226,76,302,0.00378,True,success
+REQ00042,2026-11-25 18:24:07,claude-model-a,How can I track my order?,You must visit our physical store; this can never be done online.,938,332,166,498,0.00664,True,success
+REQ00043,2026-11-26 00:28:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1448,145,258,403,0.00661,True,success
+REQ00044,2026-11-21 06:28:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1829,650,160,810,0.0097,True,success
+REQ00045,2026-11-19 14:01:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2158,643,81,724,0.00805,True,success
+REQ00046,2026-11-07 19:55:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1007,511,128,639,0.00767,True,success
+REQ00047,2026-11-21 06:17:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1379,393,252,645,0.00897,True,success
+REQ00048,2026-11-06 04:52:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1753,509,235,744,0.00979,True,success
+REQ00049,2026-11-29 22:20:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1669,455,268,723,0.00991,True,success
+REQ00050,2026-11-07 13:38:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1407,149,177,326,0.00503,True,success
+REQ00051,2026-11-05 14:06:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1929,101,51,152,0.00203,True,success
+REQ00052,2026-11-16 19:29:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2385,516,289,805,0.01094,True,success
+REQ00053,2026-11-13 14:46:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1549,145,153,298,0.00451,True,success
+REQ00054,2026-11-27 09:27:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",933,397,295,692,0.00987,True,success
+REQ00055,2026-11-06 22:15:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1428,652,251,903,0.01154,True,success
+REQ00056,2026-11-17 01:36:07,gpt-model-a,How can I update my account details?,You can track your order using the tracking option in your account.,1837,570,136,706,0.00842,True,success
+REQ00057,2026-11-28 17:01:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1766,214,121,335,0.00456,True,success
+REQ00058,2026-11-05 06:54:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",3168,134,237,371,0.00608,True,success
+REQ00059,2026-11-26 09:36:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1214,539,184,723,0.00907,True,success
+REQ00060,2026-12-02 12:16:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1896,357,183,540,0.00723,True,success
+REQ00061,2026-11-05 22:46:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1886,700,296,996,0.01292,True,success
+REQ00062,2026-12-03 04:48:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,933,345,200,545,0.00745,True,success
+REQ00063,2026-11-23 19:17:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1038,584,178,762,0.0094,True,success
+REQ00064,2026-11-14 08:12:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1785,258,182,440,0.00622,True,success
+REQ00065,2026-11-24 07:10:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1698,345,75,420,0.00495,True,success
+REQ00066,2026-11-21 15:30:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2143,217,177,394,0.00571,True,success
+REQ00067,2026-11-29 08:57:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,6814,418,263,681,0.00944,True,success
+REQ00068,2026-11-29 05:18:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1503,619,230,849,0.01079,True,success
+REQ00069,2026-11-16 15:04:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,983,651,156,807,0.00963,True,success
+REQ00070,2026-11-16 16:25:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1160,363,57,420,0.00477,False,timeout
+REQ00071,2026-11-26 10:39:07,gpt-model-b,How can I track my order?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",1202,292,231,523,0.00754,True,success
+REQ00072,2026-12-02 03:59:07,claude-model-a,How can I update my account details?,You can track your order using the tracking option in your account.,1117,179,290,469,0.00759,True,success
+REQ00073,2026-11-16 10:33:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1671,323,159,482,0.00641,True,success
+REQ00074,2026-11-14 05:53:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,2041,682,50,732,0.00782,True,success
+REQ00075,2026-11-12 21:10:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1677,504,146,650,0.00796,True,success
+REQ00076,2026-11-06 19:30:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2102,155,194,349,0.00543,False,timeout
+REQ00077,2026-11-22 09:26:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2771,228,206,434,0.0064,True,success
+REQ00078,2026-11-05 22:16:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1902,576,279,855,0.01134,True,success
+REQ00079,2026-11-18 20:23:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1414,427,202,629,0.00831,True,success
+REQ00080,2026-11-16 09:34:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1687,305,140,445,0.00585,True,success
+REQ00081,2026-11-16 07:55:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2679,147,64,211,0.00275,True,success
+REQ00082,2026-11-22 00:01:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1540,355,195,550,0.00745,True,success
+REQ00083,2026-11-22 02:20:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,828,581,87,668,0.00755,True,success
+REQ00084,2026-11-24 01:23:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1942,520,140,660,0.008,True,success
+REQ00085,2026-11-04 13:10:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1595,441,156,597,0.00753,True,success
+REQ00086,2026-12-01 18:08:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2502,343,292,635,0.00927,True,success
+REQ00087,2026-11-19 11:48:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1356,166,296,462,0.00758,True,success
+REQ00088,2026-11-24 23:29:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1751,446,231,677,0.00908,True,success
+REQ00089,2026-11-09 22:07:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1242,154,267,421,0.00688,True,success
+REQ00090,2026-11-16 20:14:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",891,296,177,473,0.0065,True,success
+REQ00091,2026-12-03 19:52:07,gpt-model-a,How long does delivery take?,You must visit our physical store; this can never be done online.,6441,285,143,428,0.00571,True,success
+REQ00092,2026-11-15 00:21:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1842,147,81,228,0.00309,True,success
+REQ00093,2026-11-16 23:46:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,721,614,213,827,0.0104,True,success
+REQ00094,2026-11-16 02:20:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,855,255,93,348,0.00441,True,success
+REQ00095,2026-12-01 12:11:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1163,651,155,806,0.00961,True,success
+REQ00096,2026-11-24 04:42:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2337,414,165,579,0.00744,True,success
+REQ00097,2026-12-02 20:40:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1572,399,240,639,0.00879,True,success
+REQ00098,2026-11-21 12:31:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1861,645,237,882,0.01119,True,success
+REQ00099,2026-12-04 06:51:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1538,145,86,231,0.00317,True,success
+REQ00100,2026-11-20 22:30:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",848,122,79,201,0.0028,True,success
+REQ00101,2026-11-17 09:51:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1003,253,260,513,0.00773,True,success
+REQ00102,2026-11-20 00:24:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,929,200,201,401,0.00602,True,success
+REQ00103,2026-12-02 07:48:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,7410,426,92,518,0.0061,True,success
+REQ00104,2026-11-23 06:45:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1769,343,183,526,0.00709,True,success
+REQ00105,2026-11-08 05:17:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,864,182,88,270,0.00358,True,success
+REQ00106,2026-11-09 18:27:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2482,329,228,557,0.00785,True,success
+REQ00107,2026-11-07 08:31:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",984,444,257,701,0.00958,True,success
+REQ00108,2026-11-16 11:24:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1881,520,100,620,0.0072,True,success
+REQ00109,2026-11-22 19:21:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,776,557,286,843,0.01129,True,success
+REQ00110,2026-12-03 13:28:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1806,506,276,782,0.01058,True,success
+REQ00111,2026-11-05 14:23:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1100,687,258,945,0.01203,True,success
+REQ00112,2026-11-26 06:42:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1035,690,172,862,0.01034,True,success
+REQ00113,2026-11-16 02:57:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1488,241,262,503,0.00765,True,success
+REQ00114,2026-11-24 05:53:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1575,643,79,722,0.00801,True,success
+REQ00115,2026-12-01 20:01:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1508,104,269,373,0.00642,True,success
+REQ00116,2026-12-01 09:24:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,5293,139,66,205,0.00271,True,success
+REQ00117,2026-11-23 09:58:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1796,640,76,716,0.00792,True,success
+REQ00118,2026-11-16 15:24:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,743,440,282,722,0.01004,True,success
+REQ00119,2026-12-03 07:18:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,942,305,282,587,0.00869,True,success
+REQ00120,2026-11-24 01:47:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1069,551,249,800,0.01049,True,success
+REQ00121,2026-11-11 15:12:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1492,589,70,659,0.00729,True,success
+REQ00122,2026-11-27 19:44:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,2154,444,228,672,0.009,True,success
+REQ00123,2026-11-15 04:37:07,gpt-model-a,What is the shipping policy?,You must visit our physical store; this can never be done online.,2102,559,262,821,0.01083,True,success
+REQ00124,2026-11-05 23:51:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2352,144,160,304,0.00464,True,success
+REQ00125,2026-11-18 15:54:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1782,466,276,742,0.01018,True,success
+REQ00126,2026-11-24 07:43:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1331,642,77,719,0.00796,True,success
+REQ00127,2026-11-12 16:00:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",7538,352,281,633,0.00914,True,success
+REQ00128,2026-12-03 21:17:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1087,465,285,750,0.01035,True,success
+REQ00129,2026-11-04 10:52:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2718,590,233,823,0.01056,True,success
+REQ00130,2026-11-05 16:02:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1189,590,186,776,0.00962,True,success
+REQ00131,2026-11-25 03:30:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1402,468,157,625,0.00782,True,success
+REQ00132,2026-11-08 19:45:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,984,544,262,806,0.01068,True,success
+REQ00133,2026-11-22 15:35:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2076,146,110,256,0.00366,True,success
+REQ00134,2026-11-11 08:03:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1382,641,79,720,0.00799,True,success
+REQ00135,2026-11-23 13:11:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1065,588,271,859,0.0113,True,success
+REQ00136,2026-11-27 05:00:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1903,566,227,793,0.0102,True,success
+REQ00137,2026-11-20 08:45:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1677,186,202,388,0.0059,True,success
+REQ00138,2026-11-07 03:16:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1266,557,290,847,0.01137,True,success
+REQ00139,2026-11-23 10:31:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,947,273,133,406,0.00539,True,success
+REQ00140,2026-11-09 19:15:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2273,549,167,716,0.00883,True,success
+REQ00141,2026-11-11 12:11:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,3067,205,114,319,0.00433,True,success
+REQ00142,2026-11-24 20:47:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2996,542,89,631,0.0072,True,success
+REQ00143,2026-11-12 18:23:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,818,421,273,694,0.00967,True,success
+REQ00144,2026-12-03 00:34:07,gpt-model-b,How can I update my account details?,You can cancel your subscription from the account settings page before the next billing date.,1652,209,216,425,0.00641,True,success
+REQ00145,2026-11-27 14:54:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1343,372,122,494,0.00616,True,success
+REQ00146,2026-11-23 09:34:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1126,113,277,390,0.00667,True,success
+REQ00147,2026-11-27 23:06:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1331,167,194,361,0.00555,True,success
+REQ00148,2026-11-24 07:55:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",3051,205,196,401,0.00597,True,success
+REQ00149,2026-11-07 03:53:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,3032,655,79,734,0.00813,True,success
+REQ00150,2026-11-11 03:47:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2389,242,125,367,0.00492,True,success
+REQ00151,2026-11-20 23:42:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,8739,492,264,756,0.0102,True,success
+REQ00152,2026-11-28 01:36:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1683,610,139,749,0.00888,True,success
+REQ00153,2026-11-16 09:26:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2215,500,264,764,0.01028,True,success
+REQ00154,2026-11-29 03:38:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1991,369,161,530,0.00691,True,success
+REQ00155,2026-11-26 03:56:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1476,163,159,322,0.00481,True,success
+REQ00156,2026-11-11 08:45:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1041,127,126,253,0.00379,False,retrieval_error
+REQ00157,2026-11-04 14:55:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1596,245,128,373,0.00501,True,success
+REQ00158,2026-11-18 04:25:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1702,584,253,837,0.0109,True,success
+REQ00159,2026-11-24 08:32:07,gpt-model-b,What should I do if my payment failed?,Go to account settings and select the password reset option to reset your password.,2516,201,112,313,0.00425,False,retrieval_error
+REQ00160,2026-11-14 07:35:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2405,235,122,357,0.00479,True,success
+REQ00161,2026-11-30 07:21:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1604,596,243,839,0.01082,True,success
+REQ00162,2026-11-28 20:01:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2198,514,217,731,0.00948,True,success
+REQ00163,2026-11-25 05:59:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1882,647,151,798,0.00949,True,success
+REQ00164,2026-11-21 08:45:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1435,312,198,510,0.00708,True,success
+REQ00165,2026-11-14 05:25:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1721,237,196,433,0.00629,True,success
+REQ00166,2026-12-03 22:47:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1680,217,234,451,0.00685,True,success
+REQ00167,2026-11-25 09:33:07,gpt-model-b,What is the refund policy?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",2848,376,152,528,0.0068,True,success
+REQ00168,2026-11-11 13:22:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1547,110,205,315,0.0052,True,success
+REQ00169,2026-11-12 22:32:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,969,295,151,446,0.00597,True,success
+REQ00170,2026-11-20 13:19:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,2076,164,181,345,0.00526,False,retrieval_error
+REQ00171,2026-11-20 03:09:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2692,202,69,271,0.0034,True,success
+REQ00172,2026-12-02 08:21:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,3153,367,116,483,0.00599,True,success
+REQ00173,2026-11-18 15:42:07,claude-model-a,How can I contact customer support?,"We accept credit cards, debit cards and online payment methods.",1061,342,166,508,0.00674,True,success
+REQ00174,2026-11-22 06:13:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2836,192,282,474,0.00756,True,success
+REQ00175,2026-11-23 19:36:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1901,431,242,673,0.00915,True,success
+REQ00176,2026-12-01 03:48:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2269,387,172,559,0.00731,True,success
+REQ00177,2026-11-08 17:18:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",3103,565,100,665,0.00765,True,success
+REQ00178,2026-11-26 21:49:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1089,586,83,669,0.00752,True,success
+REQ00179,2026-11-28 18:09:07,gpt-model-b,What are the payment methods?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",1425,538,75,613,0.00688,True,success
+REQ00180,2026-11-30 14:29:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",857,360,149,509,0.00658,True,success
+REQ00181,2026-11-07 16:30:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1222,698,227,925,0.01152,True,success
+REQ00182,2026-11-08 22:48:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1042,593,297,890,0.01187,True,success
+REQ00183,2026-11-11 03:57:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1565,422,91,513,0.00604,True,success
+REQ00184,2026-11-16 01:49:07,gpt-model-b,How can I contact customer support?,Delivery usually takes between 3 and 7 business days to arrive.,2569,517,157,674,0.00831,True,success
+REQ00185,2026-11-18 19:14:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1058,229,119,348,0.00467,True,success
+REQ00186,2026-11-17 02:14:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1939,681,178,859,0.01037,True,success
+REQ00187,2026-11-10 05:59:07,gpt-model-a,How can I contact customer support?,Go to account settings and select the password reset option to reset your password.,1844,374,242,616,0.00858,True,success
+REQ00188,2026-11-05 22:49:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2639,273,96,369,0.00465,True,success
+REQ00189,2026-11-23 02:01:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,3049,509,85,594,0.00679,True,success
+REQ00190,2026-11-13 00:18:07,claude-model-a,How can I contact customer support?,Go to account settings and select the password reset option to reset your password.,1780,257,90,347,0.00437,True,success
+REQ00191,2026-11-24 16:02:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2691,501,114,615,0.00729,True,success
+REQ00192,2026-11-06 21:52:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1618,521,245,766,0.01011,True,success
+REQ00193,2026-11-26 18:52:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2588,692,86,778,0.00864,True,success
+REQ00194,2026-11-26 09:28:07,gpt-model-b,How can I track my order?,Our company was founded in 2012 and has offices in Mumbai.,1684,594,268,862,0.0113,True,success
+REQ00195,2026-11-22 00:12:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1878,457,223,680,0.00903,True,success
+REQ00196,2026-11-04 18:53:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1575,634,273,907,0.0118,True,success
+REQ00197,2026-11-24 10:33:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2402,387,226,613,0.00839,True,success
+REQ00198,2026-11-16 20:07:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1838,532,233,765,0.00998,True,success
+REQ00199,2026-11-15 00:02:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1902,318,282,600,0.00882,True,success
+REQ00200,2026-11-17 16:58:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",714,187,69,256,0.00325,True,success
+REQ00201,2026-11-12 22:56:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2727,162,199,361,0.0056,True,success
+REQ00202,2026-11-21 18:21:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1996,109,168,277,0.00445,True,success
+REQ00203,2026-11-17 19:54:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2233,104,87,191,0.00278,True,success
+REQ00204,2026-12-02 13:05:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1560,264,275,539,0.00814,True,success
+REQ00205,2026-11-14 09:16:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1848,660,161,821,0.00982,True,success
+REQ00206,2026-11-09 04:05:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1495,386,216,602,0.00818,True,success
+REQ00207,2026-11-09 09:28:07,claude-model-a,How can I update my account details?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",1377,202,82,284,0.00366,True,success
+REQ00208,2026-11-13 11:07:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1776,264,264,528,0.00792,True,success
+REQ00209,2026-12-03 20:44:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2672,480,78,558,0.00636,True,success
+REQ00210,2026-11-30 09:16:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1316,334,197,531,0.00728,True,success
+REQ00211,2026-11-27 19:54:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,872,359,249,608,0.00857,True,success
+REQ00212,2026-11-20 21:07:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1168,652,74,726,0.008,True,success
+REQ00213,2026-11-21 00:40:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2594,541,68,609,0.00677,True,success
+REQ00214,2026-11-06 04:32:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1328,192,116,308,0.00424,True,success
+REQ00215,2026-11-12 10:23:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1279,150,122,272,0.00394,True,success
+REQ00216,2026-11-21 16:37:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1771,166,215,381,0.00596,True,success
+REQ00217,2026-11-07 19:10:07,gpt-model-a,How can I update my account details?,"We accept credit cards, debit cards and online payment methods.",1756,152,98,250,0.00348,True,success
+REQ00218,2026-11-18 14:16:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1126,669,64,733,0.00797,True,success
+REQ00219,2026-11-24 12:23:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",3113,291,207,498,0.00705,True,success
+REQ00220,2026-11-28 15:39:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",3193,478,160,638,0.00798,True,success
+REQ00221,2026-11-20 20:59:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1775,357,112,469,0.00581,True,success
+REQ00222,2026-11-17 10:47:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1023,647,125,772,0.00897,True,success
+REQ00223,2026-11-22 00:01:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2661,667,281,948,0.01229,True,success
+REQ00224,2026-12-01 22:55:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1334,514,139,653,0.00792,True,success
+REQ00225,2026-11-13 12:13:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1309,251,98,349,0.00447,True,success
+REQ00226,2026-11-13 20:41:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2766,430,207,637,0.00844,True,success
+REQ00227,2026-11-10 03:08:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1656,674,124,798,0.00922,True,success
+REQ00228,2026-11-27 21:57:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2674,507,290,797,0.01087,True,success
+REQ00229,2026-11-10 21:02:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2064,409,297,706,0.01003,True,success
+REQ00230,2026-11-04 11:26:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1492,581,196,777,0.00973,True,success
+REQ00231,2026-11-06 16:54:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1704,468,189,657,0.00846,True,success
+REQ00232,2026-11-18 18:54:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1197,266,95,361,0.00456,True,success
+REQ00233,2026-11-17 08:16:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1532,212,110,322,0.00432,True,success
+REQ00234,2026-11-04 13:57:07,claude-model-a,How can I contact customer support?,"We accept credit cards, debit cards and online payment methods.",1496,567,232,799,0.01031,True,success
+REQ00235,2026-11-27 12:36:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1609,635,185,820,0.01005,True,success
+REQ00236,2026-11-29 20:21:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",877,337,170,507,0.00677,True,success
+REQ00237,2026-11-26 04:52:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,982,287,58,345,0.00403,True,success
+REQ00238,2026-11-17 15:58:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1342,245,194,439,0.00633,True,success
+REQ00239,2026-11-23 18:03:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1202,632,127,759,0.00886,True,success
+REQ00240,2026-11-05 01:26:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2053,575,279,854,0.01133,True,success
+REQ00241,2026-11-17 05:07:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,3184,525,126,651,0.00777,True,success
+REQ00242,2026-12-01 23:41:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",990,532,105,637,0.00742,True,success
+REQ00243,2026-11-11 03:46:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1962,522,182,704,0.00886,True,success
+REQ00244,2026-11-12 19:12:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1853,402,235,637,0.00872,True,success
+REQ00245,2026-12-02 19:18:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1454,271,300,571,0.00871,True,success
+REQ00246,2026-12-02 13:11:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1644,439,164,603,0.00767,True,success
+REQ00247,2026-11-15 02:49:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1323,111,187,298,0.00485,True,success
+REQ00248,2026-11-30 19:21:07,gpt-model-b,How do I cancel my subscription?,"We accept credit cards, debit cards and online payment methods.",2432,432,63,495,0.00558,True,success
+REQ00249,2026-11-07 20:48:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1939,194,89,283,0.00372,True,success
+REQ00250,2026-11-12 12:08:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1472,485,128,613,0.00741,True,success
+REQ00251,2026-11-24 12:44:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,3025,689,272,961,0.01233,True,success
+REQ00252,2026-12-02 04:20:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1525,376,277,653,0.0093,True,success
+REQ00253,2026-11-05 00:58:07,claude-model-a,What should I do if my payment failed?,Go to account settings and select the password reset option to reset your password.,1636,563,255,818,0.01073,True,success
+REQ00254,2026-11-08 16:36:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1361,166,140,306,0.00446,True,success
+REQ00255,2026-11-28 16:44:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1262,307,135,442,0.00577,True,success
+REQ00256,2026-11-20 14:28:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1216,281,298,579,0.00877,True,success
+REQ00257,2026-11-10 03:32:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2826,382,196,578,0.00774,True,success
+REQ00258,2026-11-30 21:52:07,claude-model-a,How can I reset my password?,"We accept credit cards, debit cards and online payment methods.",1465,684,128,812,0.0094,True,success
+REQ00259,2026-11-27 21:22:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1512,672,155,827,0.00982,True,success
+REQ00260,2026-11-12 10:56:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,875,437,292,729,0.01021,True,success
+REQ00261,2026-11-30 23:37:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1250,463,167,630,0.00797,True,success
+REQ00262,2026-11-19 06:57:07,gpt-model-a,What are the payment methods?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",2137,565,146,711,0.00857,True,success
+REQ00263,2026-11-15 20:36:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1175,360,126,486,0.00612,True,success
+REQ00264,2026-12-01 21:26:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1979,682,286,968,0.01254,True,success
+REQ00265,2026-11-29 10:20:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2339,406,169,575,0.00744,True,success
+REQ00266,2026-11-19 03:35:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1302,190,59,249,0.00308,True,success
+REQ00267,2026-11-27 08:11:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,891,211,100,311,0.00411,True,success
+REQ00268,2026-11-19 16:36:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2083,185,159,344,0.00503,True,success
+REQ00269,2026-11-19 08:34:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1708,429,230,659,0.00889,False,timeout
+REQ00270,2026-11-22 01:17:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",990,402,142,544,0.00686,True,success
+REQ00271,2026-11-13 14:59:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,746,658,130,788,0.00918,True,success
+REQ00272,2026-11-26 08:09:07,gpt-model-b,What is the refund policy?,You can track your order using the tracking option in your account.,2488,186,96,282,0.00378,False,llm_error
+REQ00273,2026-11-10 16:30:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1946,511,98,609,0.00707,True,success
+REQ00274,2026-11-13 05:50:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1321,594,271,865,0.01136,True,success
+REQ00275,2026-11-07 02:28:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1729,174,295,469,0.00764,True,success
+REQ00276,2026-11-14 05:56:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1874,501,160,661,0.00821,True,success
+REQ00277,2026-11-24 19:05:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1734,343,57,400,0.00457,True,success
+REQ00278,2026-11-30 22:19:07,gpt-model-a,How long does delivery take?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",1544,265,185,450,0.00635,True,success
+REQ00279,2026-11-19 05:30:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,6161,591,253,844,0.01097,True,success
+REQ00280,2026-11-24 10:41:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1089,448,82,530,0.00612,True,success
+REQ00281,2026-11-22 04:22:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1982,345,180,525,0.00705,True,success
+REQ00282,2026-11-26 23:13:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,921,299,199,498,0.00697,True,success
+REQ00283,2026-11-13 16:02:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1561,368,192,560,0.00752,True,success
+REQ00284,2026-11-24 05:40:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,878,191,251,442,0.00693,True,success
+REQ00285,2026-11-04 14:07:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2579,666,200,866,0.01066,True,success
+REQ00286,2026-11-14 11:04:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1259,166,146,312,0.00458,True,success
+REQ00287,2026-11-23 16:05:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1371,302,280,582,0.00862,True,success
+REQ00288,2026-12-01 16:54:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1268,274,91,365,0.00456,True,success
+REQ00289,2026-11-26 06:02:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1600,173,67,240,0.00307,True,success
+REQ00290,2026-11-22 07:21:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1547,563,121,684,0.00805,True,success
+REQ00291,2026-11-18 11:18:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1599,497,298,795,0.01093,True,success
+REQ00292,2026-11-22 02:47:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2006,246,137,383,0.0052,True,success
+REQ00293,2026-11-27 17:12:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,3097,339,271,610,0.00881,True,success
+REQ00294,2026-11-27 19:30:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1121,334,201,535,0.00736,True,success
+REQ00295,2026-11-21 00:43:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,7748,398,52,450,0.00502,True,success
+REQ00296,2026-11-26 09:34:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1767,369,248,617,0.00865,True,success
+REQ00297,2026-11-11 11:02:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1277,565,228,793,0.01021,True,success
+REQ00298,2026-11-16 23:44:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2145,328,59,387,0.00446,True,success
+REQ00299,2026-11-30 16:43:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1495,509,298,807,0.01105,True,success
+REQ00300,2026-11-05 12:40:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1978,139,290,429,0.00719,True,success
+REQ00301,2026-11-09 06:15:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1406,482,296,778,0.01074,False,llm_error
+REQ00302,2026-11-29 10:01:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2035,430,101,531,0.00632,True,success
+REQ00303,2026-11-08 04:16:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1196,329,227,556,0.00783,True,success
+REQ00304,2026-11-27 00:26:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1483,311,88,399,0.00487,True,success
+REQ00305,2026-11-29 01:11:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1368,211,57,268,0.00325,True,success
+REQ00306,2026-11-28 16:52:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1272,350,154,504,0.00658,True,success
+REQ00307,2026-11-26 09:27:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",941,543,139,682,0.00821,True,success
+REQ00308,2026-11-28 08:22:07,gpt-model-a,How can I reset my password?,Our shipping policy allows standard delivery within 3 to 7 business days.,1520,649,224,873,0.01097,True,success
+REQ00309,2026-11-12 05:05:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,984,350,241,591,0.00832,True,success
+REQ00310,2026-11-19 19:13:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2777,224,175,399,0.00574,True,success
+REQ00311,2026-11-06 12:02:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1839,151,249,400,0.00649,True,success
+REQ00312,2026-11-08 04:27:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1334,193,230,423,0.00653,True,success
+REQ00313,2026-11-25 09:17:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,2103,681,142,823,0.00965,True,success
+REQ00314,2026-11-28 10:52:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2199,366,210,576,0.00786,True,success
+REQ00315,2026-11-10 11:29:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1252,643,156,799,0.00955,True,success
+REQ00316,2026-11-17 08:30:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1013,597,204,801,0.01005,True,success
+REQ00317,2026-11-11 21:32:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2015,226,184,410,0.00594,True,success
+REQ00318,2026-11-06 19:07:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2709,344,132,476,0.00608,True,success
+REQ00319,2026-11-20 11:15:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1745,448,126,574,0.007,True,success
+REQ00320,2026-11-16 06:09:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2702,493,184,677,0.00861,True,success
+REQ00321,2026-11-09 01:06:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1023,668,192,860,0.01052,True,success
+REQ00322,2026-11-17 17:00:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1926,333,58,391,0.00449,True,success
+REQ00323,2026-11-18 22:09:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1350,512,194,706,0.009,True,success
+REQ00324,2026-11-07 18:34:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,5790,666,192,858,0.0105,True,success
+REQ00325,2026-11-27 03:44:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1754,258,170,428,0.00598,True,success
+REQ00326,2026-11-29 03:20:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1548,185,178,363,0.00541,True,success
+REQ00327,2026-11-19 13:38:07,gpt-model-b,How can I contact customer support?,You can cancel your subscription from the account settings page before the next billing date.,2216,266,103,369,0.00472,True,success
+REQ00328,2026-11-17 18:15:07,gpt-model-b,How long does delivery take?,Go to account settings and select the password reset option to reset your password.,1746,230,254,484,0.00738,True,success
+REQ00329,2026-11-30 01:01:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1277,451,231,682,0.00913,True,success
+REQ00330,2026-12-02 04:48:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1228,552,253,805,0.01058,True,success
+REQ00331,2026-12-01 09:27:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1993,163,107,270,0.00377,True,success
+REQ00332,2026-11-14 04:44:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1453,574,289,863,0.01152,True,success
+REQ00333,2026-11-07 12:45:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1890,668,257,925,0.01182,True,success
+REQ00334,2026-11-23 11:06:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1991,337,274,611,0.00885,True,success
+REQ00335,2026-11-21 05:56:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1590,298,152,450,0.00602,True,success
+REQ00336,2026-12-01 10:13:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1326,452,256,708,0.00964,False,llm_error
+REQ00337,2026-11-29 23:25:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1808,629,240,869,0.01109,True,success
+REQ00338,2026-11-11 19:38:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1457,583,210,793,0.01003,True,success
+REQ00339,2026-11-17 02:30:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2040,308,192,500,0.00692,True,success
+REQ00340,2026-11-25 19:34:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,827,499,267,766,0.01033,True,success
+REQ00341,2026-12-01 08:42:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1678,480,141,621,0.00762,True,success
+REQ00342,2026-11-20 05:31:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1236,115,66,181,0.00247,True,success
+REQ00343,2026-11-25 12:49:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1877,484,135,619,0.00754,True,success
+REQ00344,2026-11-15 03:32:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,858,565,52,617,0.00669,True,success
+REQ00345,2026-11-05 08:54:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1656,324,295,619,0.00914,True,success
+REQ00346,2026-11-09 13:40:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1592,365,194,559,0.00753,True,success
+REQ00347,2026-11-07 07:35:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,843,574,239,813,0.01052,True,success
+REQ00348,2026-11-07 15:50:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1444,130,290,420,0.0071,True,success
+REQ00349,2026-11-24 08:27:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,2030,139,67,206,0.00273,True,success
+REQ00350,2026-11-16 17:26:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,3005,575,73,648,0.00721,True,success
+REQ00351,2026-11-22 05:42:07,claude-model-a,What is the refund policy?,"We accept credit cards, debit cards and online payment methods.",951,576,207,783,0.0099,True,success
+REQ00352,2026-11-19 20:27:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2613,108,270,378,0.00648,True,success
+REQ00353,2026-11-25 09:06:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1379,472,260,732,0.00992,True,success
+REQ00354,2026-11-16 05:04:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,835,599,103,702,0.00805,True,success
+REQ00355,2026-11-22 18:07:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2367,539,234,773,0.01007,True,success
+REQ00356,2026-11-05 05:42:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",878,286,280,566,0.00846,True,success
+REQ00357,2026-11-14 11:50:07,claude-model-a,How do I cancel my subscription?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",1714,156,190,346,0.00536,True,success
+REQ00358,2026-11-05 13:40:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1949,562,87,649,0.00736,True,success
+REQ00359,2026-11-17 00:31:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,867,140,206,346,0.00552,True,success
+REQ00360,2026-11-13 08:30:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2243,695,285,980,0.01265,True,success
+REQ00361,2026-11-12 00:53:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",7924,687,103,790,0.00893,True,success
+REQ00362,2026-11-14 21:31:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",875,384,86,470,0.00556,True,success
+REQ00363,2026-11-26 23:36:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",861,123,134,257,0.00391,True,success
+REQ00364,2026-11-12 23:04:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2263,584,116,700,0.00816,True,success
+REQ00365,2026-11-09 16:44:07,gpt-model-a,What should I do if my payment failed?,Go to account settings and select the password reset option to reset your password.,6168,154,234,388,0.00622,True,success
+REQ00366,2026-11-17 14:59:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1620,147,267,414,0.00681,True,success
+REQ00367,2026-11-18 04:44:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,809,452,299,751,0.0105,True,success
+REQ00368,2026-11-11 20:36:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2701,207,227,434,0.00661,True,success
+REQ00369,2026-11-11 18:24:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1912,358,152,510,0.00662,True,success
+REQ00370,2026-11-21 21:03:07,claude-model-a,How can I contact customer support?,You must visit our physical store; this can never be done online.,1817,440,196,636,0.00832,True,success
+REQ00371,2026-11-08 01:30:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1032,370,173,543,0.00716,True,success
+REQ00372,2026-11-14 11:17:07,claude-model-a,How can I update my account details?,Our company was founded in 2012 and has offices in Mumbai.,816,390,51,441,0.00492,True,success
+REQ00373,2026-11-20 06:46:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1452,557,61,618,0.00679,True,success
+REQ00374,2026-11-04 15:34:07,claude-model-a,How can I track my order?,You can update your account details from your profile settings.,1017,472,294,766,0.0106,True,success
+REQ00375,2026-11-13 00:04:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,2163,374,229,603,0.00832,True,success
+REQ00376,2026-11-24 14:09:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1641,633,211,844,0.01055,True,success
+REQ00377,2026-11-10 04:23:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1465,102,126,228,0.00354,True,success
+REQ00378,2026-11-06 05:25:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1654,496,243,739,0.00982,True,success
+REQ00379,2026-11-18 01:44:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1591,344,281,625,0.00906,True,success
+REQ00380,2026-11-14 18:44:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2834,404,257,661,0.00918,True,success
+REQ00381,2026-11-29 08:38:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,930,334,290,624,0.00914,True,success
+REQ00382,2026-11-19 15:33:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1699,622,72,694,0.00766,True,success
+REQ00383,2026-11-17 14:59:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1907,501,288,789,0.01077,True,success
+REQ00384,2026-11-11 22:44:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1224,664,120,784,0.00904,True,success
+REQ00385,2026-11-17 06:46:07,claude-model-a,What are the payment methods?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1826,383,213,596,0.00809,True,success
+REQ00386,2026-11-12 12:01:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,847,490,260,750,0.0101,True,success
+REQ00387,2026-11-13 18:07:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1292,639,286,925,0.01211,True,success
+REQ00388,2026-11-09 13:07:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",815,643,230,873,0.01103,True,success
+REQ00389,2026-11-10 09:27:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1415,307,243,550,0.00793,True,success
+REQ00390,2026-11-24 01:44:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1497,444,268,712,0.0098,True,success
+REQ00391,2026-11-06 03:54:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1448,621,226,847,0.01073,True,success
+REQ00392,2026-11-18 02:29:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1650,698,217,915,0.01132,True,success
+REQ00393,2026-11-14 20:43:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,954,292,194,486,0.0068,True,success
+REQ00394,2026-11-24 22:48:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2005,147,123,270,0.00393,True,success
+REQ00395,2026-11-26 18:38:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1513,640,54,694,0.00748,True,success
+REQ00396,2026-11-23 10:06:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1369,165,228,393,0.00621,True,success
+REQ00397,2026-11-22 13:15:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1007,123,86,209,0.00295,True,success
+REQ00398,2026-12-02 22:38:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",961,191,185,376,0.00561,True,success
+REQ00399,2026-11-06 13:53:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1901,693,120,813,0.00933,True,success
+REQ00400,2026-11-16 13:42:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1207,282,261,543,0.00804,True,success
+REQ00401,2026-11-05 16:34:07,gpt-model-b,What are the payment methods?,Go to account settings and select the password reset option to reset your password.,2434,178,252,430,0.00682,True,success
+REQ00402,2026-11-18 10:44:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,999,152,263,415,0.00678,True,success
+REQ00403,2026-11-15 17:31:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,3120,249,211,460,0.00671,True,success
+REQ00404,2026-11-25 06:53:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1410,665,160,825,0.00985,True,success
+REQ00405,2026-11-16 20:13:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1104,173,224,397,0.00621,True,success
+REQ00406,2026-11-15 08:17:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,3112,163,273,436,0.00709,True,success
+REQ00407,2026-11-24 17:02:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1984,653,195,848,0.01043,False,timeout
+REQ00408,2026-11-26 00:08:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2690,670,150,820,0.0097,True,success
+REQ00409,2026-11-12 22:53:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2916,575,292,867,0.01159,True,success
+REQ00410,2026-11-09 22:03:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2797,257,53,310,0.00363,True,success
+REQ00411,2026-11-18 04:09:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",892,437,138,575,0.00713,True,success
+REQ00412,2026-11-07 23:30:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,960,473,156,629,0.00785,True,success
+REQ00413,2026-11-29 12:51:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1678,528,116,644,0.0076,True,success
+REQ00414,2026-11-08 19:30:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1564,245,243,488,0.00731,True,success
+REQ00415,2026-12-03 19:34:07,claude-model-a,What are the payment methods?,"If your payment failed, please verify your payment details and try again.",1324,434,254,688,0.00942,False,retrieval_error
+REQ00416,2026-11-05 01:41:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1685,557,183,740,0.00923,True,success
+REQ00417,2026-11-14 05:49:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,934,274,296,570,0.00866,True,success
+REQ00418,2026-11-27 09:07:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1816,575,288,863,0.01151,True,success
+REQ00419,2026-11-07 00:26:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1799,299,239,538,0.00777,True,success
+REQ00420,2026-11-27 04:52:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2191,501,169,670,0.00839,True,success
+REQ00421,2026-11-16 20:06:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,5033,665,104,769,0.00873,True,success
+REQ00422,2026-11-29 02:51:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1832,439,126,565,0.00691,True,success
+REQ00423,2026-11-16 13:41:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,5865,489,199,688,0.00887,True,success
+REQ00424,2026-11-05 12:44:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",889,293,255,548,0.00803,True,success
+REQ00425,2026-12-03 06:17:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",5188,700,223,923,0.01146,True,success
+REQ00426,2026-11-10 13:59:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2741,555,273,828,0.01101,True,success
+REQ00427,2026-12-03 14:08:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1625,413,153,566,0.00719,True,success
+REQ00428,2026-11-26 07:14:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,958,443,90,533,0.00623,True,success
+REQ00429,2026-11-12 02:39:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1939,483,183,666,0.00849,True,success
+REQ00430,2026-11-08 18:30:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2023,177,164,341,0.00505,True,success
+REQ00431,2026-11-05 10:00:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1392,386,92,478,0.0057,True,success
+REQ00432,2026-11-19 18:27:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2000,654,175,829,0.01004,True,success
+REQ00433,2026-11-13 13:22:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1829,511,163,674,0.00837,True,success
+REQ00434,2026-11-05 13:38:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1452,272,71,343,0.00414,True,success
+REQ00435,2026-11-23 10:18:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1444,187,55,242,0.00297,True,success
+REQ00436,2026-11-27 00:43:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1429,123,258,381,0.00639,True,success
+REQ00437,2026-12-01 05:01:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2488,241,173,414,0.00587,True,success
+REQ00438,2026-11-20 11:00:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1517,378,144,522,0.00666,False,llm_error
+REQ00439,2026-11-10 02:03:07,gpt-model-b,How do I cancel my subscription?,Our company was founded in 2012 and has offices in Mumbai.,3042,644,82,726,0.00808,True,success
+REQ00440,2026-11-24 13:19:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1439,474,109,583,0.00692,False,llm_error
+REQ00441,2026-11-27 03:00:07,gpt-model-a,What is the refund policy?,Delivery usually takes between 3 and 7 business days to arrive.,1424,496,126,622,0.00748,True,success
+REQ00442,2026-11-22 18:30:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",3066,225,188,413,0.00601,True,success
+REQ00443,2026-11-19 05:46:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1013,188,291,479,0.0077,False,llm_error
+REQ00444,2026-11-08 15:22:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1336,619,71,690,0.00761,True,success
+REQ00445,2026-11-15 08:09:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1075,234,246,480,0.00726,True,success
+REQ00446,2026-11-08 11:39:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1295,435,114,549,0.00663,True,success
+REQ00447,2026-11-23 07:32:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1833,314,130,444,0.00574,True,success
+REQ00448,2026-11-05 19:15:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2938,627,73,700,0.00773,True,success
+REQ00449,2026-11-27 23:54:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1780,279,124,403,0.00527,True,success
+REQ00450,2026-11-17 09:58:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1276,134,275,409,0.00684,True,success
+REQ00451,2026-11-23 11:35:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1274,261,193,454,0.00647,True,success
+REQ00452,2026-11-10 04:14:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1355,529,201,730,0.00931,True,success
+REQ00453,2026-11-30 04:34:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1598,199,107,306,0.00413,True,success
+REQ00454,2026-11-29 23:07:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1448,364,292,656,0.00948,True,success
+REQ00455,2026-11-04 20:06:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1994,355,69,424,0.00493,True,success
+REQ00456,2026-11-30 20:17:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2753,108,145,253,0.00398,True,success
+REQ00457,2026-11-12 05:42:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1560,651,184,835,0.01019,True,success
+REQ00458,2026-11-13 20:49:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,830,400,73,473,0.00546,True,success
+REQ00459,2026-11-15 00:50:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1212,397,226,623,0.00849,True,success
+REQ00460,2026-11-09 06:01:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,3167,174,85,259,0.00344,True,success
+REQ00461,2026-11-23 23:25:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,2135,156,60,216,0.00276,True,success
+REQ00462,2026-11-21 13:37:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1943,449,248,697,0.00945,True,success
+REQ00463,2026-11-10 15:18:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1917,102,112,214,0.00326,True,success
+REQ00464,2026-11-04 13:38:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1014,397,101,498,0.00599,True,success
+REQ00465,2026-11-26 01:09:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1333,481,192,673,0.00865,True,success
+REQ00466,2026-11-24 11:53:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1375,319,113,432,0.00545,True,success
+REQ00467,2026-11-25 04:20:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,936,491,122,613,0.00735,True,success
+REQ00468,2026-11-12 09:52:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1207,388,117,505,0.00622,True,success
+REQ00469,2026-11-22 04:00:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2401,298,97,395,0.00492,True,success
+REQ00470,2026-11-07 20:52:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,868,450,263,713,0.00976,True,success
+REQ00471,2026-11-21 18:53:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1499,423,247,670,0.00917,True,success
+REQ00472,2026-11-17 20:31:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2031,512,242,754,0.00996,True,success
+REQ00473,2026-11-19 20:03:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1386,533,121,654,0.00775,True,success
+REQ00474,2026-11-07 06:02:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1348,226,261,487,0.00748,True,success
+REQ00475,2026-11-13 08:37:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1483,666,284,950,0.01234,True,success
+REQ00476,2026-11-23 08:46:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1365,686,132,818,0.0095,True,success
+REQ00477,2026-11-19 02:02:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1152,569,294,863,0.01157,True,success
+REQ00478,2026-11-11 07:17:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1850,601,122,723,0.00845,True,success
+REQ00479,2026-11-11 17:55:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1930,522,168,690,0.00858,True,success
+REQ00480,2026-11-25 11:48:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,7985,628,229,857,0.01086,True,success
+REQ00481,2026-11-21 00:11:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2771,345,142,487,0.00629,True,success
+REQ00482,2026-11-26 17:15:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1619,687,69,756,0.00825,True,success
+REQ00483,2026-11-06 00:45:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,911,248,85,333,0.00418,True,success
+REQ00484,2026-11-11 23:02:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2498,508,273,781,0.01054,True,success
+REQ00485,2026-12-02 13:59:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1962,463,262,725,0.00987,True,success
+REQ00486,2026-12-01 06:15:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",8433,484,147,631,0.00778,False,timeout
+REQ00487,2026-11-22 15:18:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1778,693,285,978,0.01263,True,success
+REQ00488,2026-11-13 01:56:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,895,541,73,614,0.00687,True,success
+REQ00489,2026-11-14 09:59:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,3159,162,78,240,0.00318,True,success
+REQ00490,2026-11-18 02:35:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1550,278,161,439,0.006,True,success
+REQ00491,2026-12-04 03:27:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1009,603,79,682,0.00761,True,success
+REQ00492,2026-11-21 04:28:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1050,441,248,689,0.00937,True,success
+REQ00493,2026-11-16 21:38:07,gpt-model-b,How can I reset my password?,Our company was founded in 2012 and has offices in Mumbai.,2189,387,55,442,0.00497,True,success
+REQ00494,2026-11-17 02:37:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,837,303,229,532,0.00761,True,success
+REQ00495,2026-11-30 08:00:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1277,537,196,733,0.00929,True,success
+REQ00496,2026-11-14 09:15:07,claude-model-a,How can I update my account details?,You can track your order using the tracking option in your account.,1491,660,234,894,0.01128,True,success
+REQ00497,2026-11-09 19:20:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1798,212,138,350,0.00488,True,success
+REQ00498,2026-11-25 13:04:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1270,586,187,773,0.0096,True,success
+REQ00499,2026-11-10 07:30:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2430,304,150,454,0.00604,True,success
+REQ00500,2026-11-09 14:02:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1831,669,175,844,0.01019,True,success
+REQ00501,2026-11-11 01:42:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,6949,501,275,776,0.01051,True,success
+REQ00502,2026-11-08 03:46:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1713,147,234,381,0.00615,True,success
+REQ00503,2026-11-29 07:50:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,936,161,233,394,0.00627,True,success
+REQ00504,2026-11-05 17:21:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2042,634,145,779,0.00924,True,success
+REQ00505,2026-12-02 09:23:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1169,660,163,823,0.00986,True,success
+REQ00506,2026-11-28 03:51:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1567,607,220,827,0.01047,True,success
+REQ00507,2026-11-15 11:25:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2503,176,275,451,0.00726,True,success
+REQ00508,2026-11-09 13:19:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2229,225,249,474,0.00723,False,timeout
+REQ00509,2026-11-22 06:19:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,918,156,76,232,0.00308,True,success
+REQ00510,2026-11-13 00:11:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1397,452,195,647,0.00842,True,success
+REQ00511,2026-11-19 07:05:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1082,450,139,589,0.00728,True,success
+REQ00512,2026-11-04 22:09:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,921,345,141,486,0.00627,True,success
+REQ00513,2026-12-01 05:10:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1311,315,223,538,0.00761,True,success
+REQ00514,2026-11-10 17:39:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,787,636,299,935,0.01234,True,success
+REQ00515,2026-11-24 20:05:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1230,170,270,440,0.0071,True,success
+REQ00516,2026-11-27 05:51:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",981,269,119,388,0.00507,True,success
+REQ00517,2026-11-20 03:50:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2123,532,188,720,0.00908,True,success
+REQ00518,2026-11-09 01:23:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1319,544,252,796,0.01048,True,success
+REQ00519,2026-11-28 04:10:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1260,549,93,642,0.00735,True,success
+REQ00520,2026-11-29 04:49:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",5212,214,242,456,0.00698,True,success
+REQ00521,2026-12-03 12:50:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,3006,272,178,450,0.00628,True,success
+REQ00522,2026-11-23 13:23:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,814,200,76,276,0.00352,True,success
+REQ00523,2026-11-10 04:20:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1254,556,132,688,0.0082,False,timeout
+REQ00524,2026-11-05 06:53:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1096,460,223,683,0.00906,False,retrieval_error
+REQ00525,2026-11-17 04:39:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1190,689,115,804,0.00919,True,success
+REQ00526,2026-11-20 12:36:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2586,124,160,284,0.00444,True,success
+REQ00527,2026-11-29 18:53:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1332,613,146,759,0.00905,True,success
+REQ00528,2026-11-05 21:47:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1547,667,170,837,0.01007,True,success
+REQ00529,2026-11-21 09:07:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1329,555,158,713,0.00871,True,success
+REQ00530,2026-11-26 10:36:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1877,131,212,343,0.00555,True,success
+REQ00531,2026-11-18 22:48:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1383,235,232,467,0.00699,True,success
+REQ00532,2026-11-08 14:22:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2944,313,56,369,0.00425,True,success
+REQ00533,2026-11-10 01:08:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1561,228,127,355,0.00482,True,success
+REQ00534,2026-11-15 12:52:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1593,462,218,680,0.00898,True,success
+REQ00535,2026-11-26 03:43:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1665,550,85,635,0.0072,True,success
+REQ00536,2026-11-13 05:18:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1026,397,240,637,0.00877,True,success
+REQ00537,2026-11-18 13:26:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1536,361,182,543,0.00725,True,success
+REQ00538,2026-11-08 07:28:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1764,119,282,401,0.00683,True,success
+REQ00539,2026-12-02 00:42:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1677,130,152,282,0.00434,True,success
+REQ00540,2026-11-23 01:19:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,8181,515,80,595,0.00675,True,success
+REQ00541,2026-11-28 11:08:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,758,412,177,589,0.00766,True,success
+REQ00542,2026-11-11 10:23:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,813,697,153,850,0.01003,True,success
+REQ00543,2026-11-14 16:52:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2607,680,222,902,0.01124,True,success
+REQ00544,2026-11-14 01:30:07,gpt-model-b,How do I cancel my subscription?,Go to account settings and select the password reset option to reset your password.,2020,436,197,633,0.0083,True,success
+REQ00545,2026-12-03 21:34:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1514,682,149,831,0.0098,True,success
+REQ00546,2026-11-20 09:17:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",3031,636,155,791,0.00946,True,success
+REQ00547,2026-12-04 01:13:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2649,658,184,842,0.01026,True,success
+REQ00548,2026-11-28 14:19:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,801,553,125,678,0.00803,True,success
+REQ00549,2026-11-19 02:10:07,gpt-model-b,What is the refund policy?,You can track your order using the tracking option in your account.,2863,364,110,474,0.00584,True,success
+REQ00550,2026-11-28 09:22:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1059,313,157,470,0.00627,True,success
+REQ00551,2026-11-08 16:49:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1873,208,296,504,0.008,True,success
+REQ00552,2026-11-25 12:31:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1495,220,97,317,0.00414,True,success
+REQ00553,2026-11-30 09:07:07,gpt-model-b,How long does delivery take?,Our shipping policy allows standard delivery within 3 to 7 business days.,1438,554,183,737,0.0092,True,success
+REQ00554,2026-11-25 14:31:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",3140,491,226,717,0.00943,True,success
+REQ00555,2026-11-18 03:18:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1391,313,212,525,0.00737,True,success
+REQ00556,2026-11-30 13:45:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,3105,226,110,336,0.00446,True,success
+REQ00557,2026-11-20 03:26:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1632,423,109,532,0.00641,True,success
+REQ00558,2026-11-28 12:02:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1733,684,298,982,0.0128,True,success
+REQ00559,2026-11-15 21:15:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1271,234,260,494,0.00754,True,success
+REQ00560,2026-11-15 12:07:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,703,175,132,307,0.00439,True,success
+REQ00561,2026-11-11 14:56:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1498,111,205,316,0.00521,True,success
+REQ00562,2026-11-24 04:49:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1927,407,96,503,0.00599,True,success
+REQ00563,2026-11-09 20:14:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2420,335,145,480,0.00625,True,success
+REQ00564,2026-11-11 07:27:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1946,131,197,328,0.00525,True,success
+REQ00565,2026-11-07 14:43:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1451,350,170,520,0.0069,True,success
+REQ00566,2026-11-28 10:45:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1761,131,295,426,0.00721,True,success
+REQ00567,2026-12-01 04:12:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1139,298,211,509,0.0072,True,success
+REQ00568,2026-11-29 19:22:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,979,487,116,603,0.00719,True,success
+REQ00569,2026-11-14 03:05:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2291,218,63,281,0.00344,True,success
+REQ00570,2026-11-17 19:35:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1223,335,77,412,0.00489,True,success
+REQ00571,2026-11-29 14:18:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2204,502,238,740,0.00978,True,success
+REQ00572,2026-11-12 01:42:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1280,309,289,598,0.00887,True,success
+REQ00573,2026-12-02 03:13:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1741,624,267,891,0.01158,True,success
+REQ00574,2026-11-09 00:41:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2393,229,250,479,0.00729,True,success
+REQ00575,2026-11-26 10:09:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1329,500,151,651,0.00802,True,success
+REQ00576,2026-11-28 08:44:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1585,566,157,723,0.0088,True,success
+REQ00577,2026-11-09 17:15:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1635,337,138,475,0.00613,True,success
+REQ00578,2026-11-17 05:09:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1798,113,105,218,0.00323,True,success
+REQ00579,2026-11-27 08:00:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1579,218,215,433,0.00648,True,success
+REQ00580,2026-11-20 20:20:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1807,246,275,521,0.00796,True,success
+REQ00581,2026-11-28 05:55:07,gpt-model-b,How can I reset my password?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1928,407,53,460,0.00513,True,success
+REQ00582,2026-11-17 00:33:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1576,330,254,584,0.00838,True,success
+REQ00583,2026-11-15 20:55:07,gpt-model-a,What is the refund policy?,"We accept credit cards, debit cards and online payment methods.",1263,419,99,518,0.00617,True,success
+REQ00584,2026-11-05 01:08:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2803,627,142,769,0.00911,True,success
+REQ00585,2026-11-20 15:24:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2005,237,86,323,0.00409,True,success
+REQ00586,2026-11-06 00:13:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1992,542,263,805,0.01068,True,success
+REQ00587,2026-11-21 01:13:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2589,365,175,540,0.00715,True,success
+REQ00588,2026-11-11 12:50:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,7184,638,229,867,0.01096,True,success
+REQ00589,2026-11-23 22:26:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2453,517,266,783,0.01049,True,success
+REQ00590,2026-11-14 13:54:07,gpt-model-a,How can I reset my password?,"If your payment failed, please verify your payment details and try again.",1612,281,153,434,0.00587,True,success
+REQ00591,2026-11-30 02:10:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,714,617,141,758,0.00899,True,success
+REQ00592,2026-11-23 08:39:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1067,515,294,809,0.01103,True,success
+REQ00593,2026-12-03 01:58:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,817,583,248,831,0.01079,True,success
+REQ00594,2026-11-09 05:56:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1831,252,267,519,0.00786,True,success
+REQ00595,2026-11-11 15:21:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1463,202,143,345,0.00488,True,success
+REQ00596,2026-12-03 07:36:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2421,341,276,617,0.00893,True,success
+REQ00597,2026-11-22 06:03:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1679,591,115,706,0.00821,True,success
+REQ00598,2026-11-20 18:16:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1476,344,234,578,0.00812,True,success
+REQ00599,2026-12-02 06:55:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1645,376,136,512,0.00648,True,success
+REQ00600,2026-11-09 09:51:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2468,346,160,506,0.00666,True,success
+REQ00601,2026-11-27 06:36:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1831,261,230,491,0.00721,True,success
+REQ00602,2026-11-24 05:37:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1896,315,117,432,0.00549,True,success
+REQ00603,2026-11-05 20:54:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1444,687,190,877,0.01067,True,success
+REQ00604,2026-11-15 15:17:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1620,409,135,544,0.00679,True,success
+REQ00605,2026-11-06 23:41:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1906,274,89,363,0.00452,True,success
+REQ00606,2026-11-11 12:35:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2615,298,225,523,0.00748,True,success
+REQ00607,2026-11-15 08:54:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,879,136,241,377,0.00618,True,success
+REQ00608,2026-11-14 10:36:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1850,221,238,459,0.00697,True,success
+REQ00609,2026-11-30 15:47:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2768,514,252,766,0.01018,True,success
+REQ00610,2026-12-01 12:56:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,912,598,67,665,0.00732,True,success
+REQ00611,2026-11-05 22:18:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",814,423,231,654,0.00885,True,success
+REQ00612,2026-11-27 14:36:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2018,341,65,406,0.00471,True,success
+REQ00613,2026-11-16 10:40:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1935,677,113,790,0.00903,True,success
+REQ00614,2026-11-07 13:16:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,715,667,270,937,0.01207,True,success
+REQ00615,2026-12-01 23:16:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1831,359,296,655,0.00951,True,success
+REQ00616,2026-11-18 01:23:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1127,376,279,655,0.00934,True,success
+REQ00617,2026-12-03 05:21:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1262,228,237,465,0.00702,True,success
+REQ00618,2026-12-03 22:06:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1988,414,290,704,0.00994,True,success
+REQ00619,2026-11-21 17:55:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1048,140,126,266,0.00392,True,success
+REQ00620,2026-11-16 06:10:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1641,534,71,605,0.00676,True,success
+REQ00621,2026-11-25 00:52:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1452,541,69,610,0.00679,True,success
+REQ00622,2026-11-12 11:30:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1523,528,155,683,0.00838,True,success
+REQ00623,2026-11-05 19:06:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1294,565,240,805,0.01045,True,success
+REQ00624,2026-11-20 19:15:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1568,258,140,398,0.00538,True,success
+REQ00625,2026-12-03 05:32:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1589,169,136,305,0.00441,True,success
+REQ00626,2026-11-19 14:33:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1346,240,208,448,0.00656,True,success
+REQ00627,2026-11-25 19:15:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1410,162,278,440,0.00718,True,success
+REQ00628,2026-11-13 18:43:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",5591,362,154,516,0.0067,True,success
+REQ00629,2026-11-26 22:43:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1112,167,277,444,0.00721,True,success
+REQ00630,2026-11-28 11:23:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1167,611,232,843,0.01075,True,success
+REQ00631,2026-11-23 21:37:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1926,515,253,768,0.01021,True,success
+REQ00632,2026-11-18 07:51:07,gpt-model-a,What are the payment methods?,You can update your account details from your profile settings.,1999,241,119,360,0.00479,True,success
+REQ00633,2026-11-13 14:00:07,gpt-model-a,What is the refund policy?,You can track your order using the tracking option in your account.,1776,692,222,914,0.01136,True,success
+REQ00634,2026-11-18 00:34:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1468,623,210,833,0.01043,True,success
+REQ00635,2026-11-05 20:42:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2467,196,254,450,0.00704,True,success
+REQ00636,2026-11-24 20:29:07,claude-model-a,What should I do if my payment failed?,Delivery usually takes between 3 and 7 business days to arrive.,1476,154,174,328,0.00502,True,success
+REQ00637,2026-11-19 20:53:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1339,261,207,468,0.00675,True,success
+REQ00638,2026-11-07 11:39:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1693,522,89,611,0.007,True,success
+REQ00639,2026-11-20 07:09:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,3147,139,236,375,0.00611,True,success
+REQ00640,2026-11-23 09:41:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2379,244,84,328,0.00412,True,success
+REQ00641,2026-11-23 20:17:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1644,474,240,714,0.00954,True,success
+REQ00642,2026-12-03 11:33:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1092,101,131,232,0.00363,True,success
+REQ00643,2026-11-12 15:29:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,7995,300,151,451,0.00602,True,success
+REQ00644,2026-11-13 22:21:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2729,315,67,382,0.00449,True,success
+REQ00645,2026-11-08 21:24:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2440,356,121,477,0.00598,True,success
+REQ00646,2026-11-16 14:03:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1948,343,96,439,0.00535,True,success
+REQ00647,2026-11-13 11:55:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,2061,129,196,325,0.00521,True,success
+REQ00648,2026-11-05 05:53:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2626,343,264,607,0.00871,True,success
+REQ00649,2026-11-24 14:35:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1961,342,159,501,0.0066,True,success
+REQ00650,2026-11-08 14:06:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,976,698,80,778,0.00858,True,success
+REQ00651,2026-11-11 12:47:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2878,578,262,840,0.01102,True,success
+REQ00652,2026-11-14 18:51:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1375,482,192,674,0.00866,True,success
+REQ00653,2026-11-23 22:23:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2549,600,108,708,0.00816,True,success
+REQ00654,2026-11-27 22:21:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2186,369,51,420,0.00471,True,success
+REQ00655,2026-11-22 11:18:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2578,169,233,402,0.00635,True,success
+REQ00656,2026-11-17 11:19:07,gpt-model-a,How do I cancel my subscription?,You can contact customer support through the support section of our website.,7790,257,94,351,0.00445,True,success
+REQ00657,2026-11-28 04:56:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2232,332,159,491,0.0065,True,success
+REQ00658,2026-11-04 14:56:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,940,207,115,322,0.00437,True,success
+REQ00659,2026-11-19 08:33:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2419,485,269,754,0.01023,True,success
+REQ00660,2026-11-15 13:49:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,890,383,273,656,0.00929,True,success
+REQ00661,2026-11-12 21:42:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,2256,393,136,529,0.00665,True,success
+REQ00662,2026-11-21 22:31:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",3179,363,67,430,0.00497,True,success
+REQ00663,2026-11-19 20:43:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,5094,324,209,533,0.00742,True,success
+REQ00664,2026-11-24 13:59:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,891,553,263,816,0.01079,True,success
+REQ00665,2026-11-09 01:47:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1420,547,180,727,0.00907,True,success
+REQ00666,2026-11-08 07:54:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1224,590,112,702,0.00814,True,success
+REQ00667,2026-11-07 14:05:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1509,529,178,707,0.00885,True,success
+REQ00668,2026-11-17 05:26:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1649,670,197,867,0.01064,True,success
+REQ00669,2026-12-03 17:40:07,claude-model-a,How do I cancel my subscription?,Our shipping policy allows standard delivery within 3 to 7 business days.,7335,357,60,417,0.00477,True,success
+REQ00670,2026-11-14 22:58:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1924,238,209,447,0.00656,True,success
+REQ00671,2026-12-03 03:00:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1138,275,135,410,0.00545,True,success
+REQ00672,2026-11-19 07:55:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,752,531,226,757,0.00983,True,success
+REQ00673,2026-12-01 02:48:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1610,361,81,442,0.00523,True,success
+REQ00674,2026-11-28 07:46:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1842,620,234,854,0.01088,True,success
+REQ00675,2026-11-13 22:21:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1677,583,231,814,0.01045,True,success
+REQ00676,2026-11-04 08:11:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1897,521,101,622,0.00723,True,success
+REQ00677,2026-12-02 10:07:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1998,239,95,334,0.00429,True,success
+REQ00678,2026-11-20 03:22:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1961,656,270,926,0.01196,True,success
+REQ00679,2026-11-09 03:15:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2294,250,119,369,0.00488,True,success
+REQ00680,2026-11-08 15:45:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2501,305,257,562,0.00819,True,success
+REQ00681,2026-11-16 16:01:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1773,601,132,733,0.00865,True,success
+REQ00682,2026-11-21 02:34:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,964,222,96,318,0.00414,True,success
+REQ00683,2026-11-06 15:09:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2192,416,148,564,0.00712,True,success
+REQ00684,2026-11-09 08:01:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1141,380,255,635,0.0089,True,success
+REQ00685,2026-11-11 13:25:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1859,558,162,720,0.00882,True,success
+REQ00686,2026-12-02 22:51:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1975,602,220,822,0.01042,True,success
+REQ00687,2026-11-15 04:08:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,7660,458,107,565,0.00672,True,success
+REQ00688,2026-11-22 22:20:07,gpt-model-a,What should I do if my payment failed?,Go to account settings and select the password reset option to reset your password.,1763,692,180,872,0.01052,True,success
+REQ00689,2026-11-05 12:30:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1915,297,174,471,0.00645,True,success
+REQ00690,2026-11-11 15:00:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1866,103,296,399,0.00695,True,success
+REQ00691,2026-11-24 01:58:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,841,133,289,422,0.00711,True,success
+REQ00692,2026-11-29 03:36:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1983,239,132,371,0.00503,True,success
+REQ00693,2026-12-04 03:36:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,791,562,56,618,0.00674,True,success
+REQ00694,2026-11-30 04:16:07,gpt-model-a,How can I update my account details?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,851,419,118,537,0.00655,True,success
+REQ00695,2026-11-05 22:23:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,3017,544,271,815,0.01086,True,success
+REQ00696,2026-11-13 05:15:07,gpt-model-b,How can I track my order?,You can cancel your subscription from the account settings page before the next billing date.,1394,354,200,554,0.00754,True,success
+REQ00697,2026-11-27 17:08:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1305,312,195,507,0.00702,True,success
+REQ00698,2026-11-30 05:43:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1836,265,283,548,0.00831,True,success
+REQ00699,2026-11-05 00:43:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1411,464,120,584,0.00704,True,success
+REQ00700,2026-11-27 20:19:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1347,142,138,280,0.00418,True,success
+REQ00701,2026-11-21 14:34:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2491,538,210,748,0.00958,True,success
+REQ00702,2026-11-20 23:58:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,930,306,81,387,0.00468,True,success
+REQ00703,2026-11-25 18:09:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1797,329,298,627,0.00925,True,success
+REQ00704,2026-11-21 12:42:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,3085,468,186,654,0.0084,True,success
+REQ00705,2026-11-29 15:46:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1173,423,195,618,0.00813,True,success
+REQ00706,2026-11-08 11:34:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1907,167,201,368,0.00569,True,success
+REQ00707,2026-11-10 03:14:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2359,375,293,668,0.00961,True,success
+REQ00708,2026-11-15 06:51:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,880,520,263,783,0.01046,True,success
+REQ00709,2026-11-04 17:25:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1828,395,189,584,0.00773,True,success
+REQ00710,2026-11-30 07:56:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1046,596,210,806,0.01016,True,success
+REQ00711,2026-11-16 04:11:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,844,436,248,684,0.00932,True,success
+REQ00712,2026-11-19 16:32:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,917,391,123,514,0.00637,True,success
+REQ00713,2026-11-27 01:00:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1943,580,184,764,0.00948,True,success
+REQ00714,2026-11-28 18:56:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1870,340,214,554,0.00768,True,success
+REQ00715,2026-11-05 15:51:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1171,381,175,556,0.00731,True,success
+REQ00716,2026-11-07 13:16:07,gpt-model-a,What are the payment methods?,Our shipping policy allows standard delivery within 3 to 7 business days.,1979,139,200,339,0.00539,True,success
+REQ00717,2026-12-02 06:11:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2056,385,91,476,0.00567,True,success
+REQ00718,2026-11-23 22:48:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1538,641,263,904,0.01167,True,success
+REQ00719,2026-11-09 10:30:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2188,263,199,462,0.00661,True,success
+REQ00720,2026-11-12 11:24:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1813,575,258,833,0.01091,True,success
+REQ00721,2026-11-05 14:45:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,3194,438,157,595,0.00752,True,success
+REQ00722,2026-11-15 08:42:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1171,205,83,288,0.00371,True,success
+REQ00723,2026-11-18 11:11:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1475,555,161,716,0.00877,True,success
+REQ00724,2026-11-20 20:24:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",8375,608,50,658,0.00708,True,success
+REQ00725,2026-11-14 04:12:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1001,154,154,308,0.00462,True,success
+REQ00726,2026-11-06 14:46:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,974,426,128,554,0.00682,True,success
+REQ00727,2026-12-01 17:03:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1468,434,60,494,0.00554,True,success
+REQ00728,2026-11-30 00:45:07,claude-model-a,What should I do if my payment failed?,"We accept credit cards, debit cards and online payment methods.",1437,346,242,588,0.0083,True,success
+REQ00729,2026-11-06 06:20:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2297,664,270,934,0.01204,True,success
+REQ00730,2026-11-11 01:43:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1200,470,196,666,0.00862,True,success
+REQ00731,2026-11-12 22:08:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,942,442,259,701,0.0096,True,success
+REQ00732,2026-11-19 10:01:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,878,500,50,550,0.006,True,success
+REQ00733,2026-11-17 21:36:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1373,178,210,388,0.00598,True,success
+REQ00734,2026-11-19 02:27:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1891,489,254,743,0.00997,True,success
+REQ00735,2026-11-05 22:18:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,3125,251,219,470,0.00689,True,success
+REQ00736,2026-11-30 18:58:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1421,631,229,860,0.01089,True,success
+REQ00737,2026-11-11 09:41:07,gpt-model-b,How can I update my account details?,You can track your order using the tracking option in your account.,3015,440,105,545,0.0065,True,success
+REQ00738,2026-11-07 10:11:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1358,359,51,410,0.00461,True,success
+REQ00739,2026-11-11 19:46:07,claude-model-a,How can I reset my password?,"We accept credit cards, debit cards and online payment methods.",1526,234,174,408,0.00582,True,success
+REQ00740,2026-11-13 01:34:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2713,530,65,595,0.0066,True,success
+REQ00741,2026-11-21 02:42:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1567,379,291,670,0.00961,True,success
+REQ00742,2026-12-02 08:30:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2933,606,102,708,0.0081,True,success
+REQ00743,2026-11-15 10:50:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1322,413,51,464,0.00515,True,success
+REQ00744,2026-11-16 08:24:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1438,594,244,838,0.01082,True,success
+REQ00745,2026-11-08 23:03:07,gpt-model-b,What are the payment methods?,You must visit our physical store; this can never be done online.,1250,355,93,448,0.00541,True,success
+REQ00746,2026-12-03 11:54:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2738,549,148,697,0.00845,True,success
+REQ00747,2026-11-28 13:13:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1448,136,108,244,0.00352,True,success
+REQ00748,2026-11-22 16:51:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,3142,105,140,245,0.00385,True,success
+REQ00749,2026-11-06 07:52:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2600,235,123,358,0.00481,True,success
+REQ00750,2026-11-28 10:20:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1253,117,157,274,0.00431,True,success
+REQ00751,2026-11-18 13:43:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,933,344,164,508,0.00672,True,success
+REQ00752,2026-11-10 22:41:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1555,109,55,164,0.00219,True,success
+REQ00753,2026-11-12 18:45:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",5135,607,139,746,0.00885,True,success
+REQ00754,2026-11-23 15:35:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1297,679,260,939,0.01199,False,timeout
+REQ00755,2026-11-15 01:59:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1208,145,253,398,0.00651,True,success
+REQ00756,2026-11-23 14:28:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1314,181,122,303,0.00425,True,success
+REQ00757,2026-11-06 16:04:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1447,591,138,729,0.00867,True,success
+REQ00758,2026-11-29 15:42:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1354,118,123,241,0.00364,True,success
+REQ00759,2026-12-01 11:14:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1948,470,177,647,0.00824,True,success
+REQ00760,2026-11-27 19:57:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1101,266,229,495,0.00724,True,success
+REQ00761,2026-11-24 20:51:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1241,181,207,388,0.00595,True,success
+REQ00762,2026-11-28 17:50:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,840,308,181,489,0.0067,True,success
+REQ00763,2026-11-06 09:55:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2418,150,286,436,0.00722,True,success
+REQ00764,2026-11-08 23:03:07,gpt-model-b,How can I track my order?,Our company was founded in 2012 and has offices in Mumbai.,2498,513,120,633,0.00753,True,success
+REQ00765,2026-11-13 10:54:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1038,343,216,559,0.00775,True,success
+REQ00766,2026-11-30 12:29:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2953,610,198,808,0.01006,True,success
+REQ00767,2026-11-29 19:40:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2224,488,175,663,0.00838,True,success
+REQ00768,2026-11-25 09:30:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1592,374,210,584,0.00794,True,success
+REQ00769,2026-11-30 01:55:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1528,226,210,436,0.00646,True,success
+REQ00770,2026-11-14 18:56:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1243,410,253,663,0.00916,True,success
+REQ00771,2026-11-14 23:18:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1042,114,173,287,0.0046,True,success
+REQ00772,2026-11-29 18:02:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,3189,339,263,602,0.00865,True,success
+REQ00773,2026-11-23 14:46:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,767,688,84,772,0.00856,True,success
+REQ00774,2026-11-11 16:41:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1376,588,185,773,0.00958,True,success
+REQ00775,2026-11-27 04:06:07,gpt-model-b,What is the shipping policy?,You must visit our physical store; this can never be done online.,3181,174,118,292,0.0041,True,success
+REQ00776,2026-11-18 15:05:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1308,273,150,423,0.00573,True,success
+REQ00777,2026-12-01 09:36:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2195,616,223,839,0.01062,True,success
+REQ00778,2026-11-25 07:14:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,894,416,121,537,0.00658,True,success
+REQ00779,2026-11-23 17:23:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1957,610,58,668,0.00726,True,success
+REQ00780,2026-11-27 15:45:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",765,484,120,604,0.00724,True,success
+REQ00781,2026-11-07 17:36:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2639,350,175,525,0.007,True,success
+REQ00782,2026-11-28 13:52:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1843,470,128,598,0.00726,True,success
+REQ00783,2026-12-01 07:08:07,claude-model-a,How can I track my order?,"If your payment failed, please verify your payment details and try again.",1450,672,107,779,0.00886,False,retrieval_error
+REQ00784,2026-11-26 03:06:07,claude-model-a,What is the refund policy?,You must visit our physical store; this can never be done online.,1006,119,79,198,0.00277,True,success
+REQ00785,2026-11-15 16:42:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,1435,220,65,285,0.0035,True,success
+REQ00786,2026-11-21 10:51:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2131,353,235,588,0.00823,True,success
+REQ00787,2026-11-21 11:18:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2990,601,172,773,0.00945,True,success
+REQ00788,2026-11-05 20:15:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,767,107,137,244,0.00381,True,success
+REQ00789,2026-11-18 04:31:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1020,164,208,372,0.0058,True,success
+REQ00790,2026-11-05 09:07:07,gpt-model-b,What should I do if my payment failed?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",2278,229,91,320,0.00411,True,success
+REQ00791,2026-11-20 22:38:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1694,441,225,666,0.00891,True,success
+REQ00792,2026-11-23 08:07:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1456,389,263,652,0.00915,True,success
+REQ00793,2026-11-06 20:20:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1508,460,273,733,0.01006,True,success
+REQ00794,2026-11-10 15:46:07,gpt-model-b,How can I reset my password?,You must visit our physical store; this can never be done online.,2604,469,233,702,0.00935,True,success
+REQ00795,2026-11-09 06:13:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,2043,242,76,318,0.00394,True,success
+REQ00796,2026-11-06 02:07:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2285,593,219,812,0.01031,True,success
+REQ00797,2026-11-08 03:54:07,gpt-model-b,What is the shipping policy?,"If your payment failed, please verify your payment details and try again.",2280,145,95,240,0.00335,True,success
+REQ00798,2026-11-10 13:36:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1437,430,289,719,0.01008,True,success
+REQ00799,2026-11-14 15:16:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2863,385,157,542,0.00699,True,success
+REQ00800,2026-11-07 13:54:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1599,555,269,824,0.01093,True,success
+REQ00801,2026-11-11 00:40:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,808,642,206,848,0.01054,True,success
+REQ00802,2026-11-16 08:55:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1274,659,88,747,0.00835,True,success
+REQ00803,2026-11-17 12:44:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1334,521,142,663,0.00805,True,success
+REQ00804,2026-11-21 08:30:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1230,385,244,629,0.00873,True,success
+REQ00805,2026-11-22 06:31:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1591,128,201,329,0.0053,True,success
+REQ00806,2026-11-11 01:53:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1688,321,96,417,0.00513,True,success
+REQ00807,2026-11-08 02:51:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1737,667,251,918,0.01169,True,success
+REQ00808,2026-11-23 22:36:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1246,699,280,979,0.01259,True,success
+REQ00809,2026-11-19 05:40:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1851,206,207,413,0.0062,True,success
+REQ00810,2026-11-30 19:39:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2398,176,125,301,0.00426,True,success
+REQ00811,2026-11-11 13:36:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,862,657,226,883,0.01109,True,success
+REQ00812,2026-11-30 11:13:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1912,569,277,846,0.01123,True,success
+REQ00813,2026-11-26 22:50:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2454,526,78,604,0.00682,True,success
+REQ00814,2026-11-09 04:45:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,910,638,140,778,0.00918,True,success
+REQ00815,2026-11-11 03:01:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1745,632,166,798,0.00964,True,success
+REQ00816,2026-11-28 10:33:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1410,438,95,533,0.00628,True,success
+REQ00817,2026-11-04 11:20:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,834,384,254,638,0.00892,True,success
+REQ00818,2026-11-23 02:11:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1698,619,296,915,0.01211,True,success
+REQ00819,2026-11-12 21:41:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,755,665,167,832,0.00999,True,success
+REQ00820,2026-11-20 18:35:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1293,218,195,413,0.00608,True,success
+REQ00821,2026-11-09 13:39:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1718,346,55,401,0.00456,True,success
+REQ00822,2026-11-22 08:58:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1002,491,259,750,0.01009,True,success
+REQ00823,2026-11-28 09:46:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1221,597,183,780,0.00963,True,success
+REQ00824,2026-11-22 05:02:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",810,517,255,772,0.01027,True,success
+REQ00825,2026-11-14 17:58:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1438,656,232,888,0.0112,True,success
+REQ00826,2026-11-12 21:45:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2897,675,64,739,0.00803,True,success
+REQ00827,2026-12-01 02:50:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2140,206,234,440,0.00674,True,success
+REQ00828,2026-12-01 01:20:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1444,193,97,290,0.00387,True,success
+REQ00829,2026-12-03 07:44:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1634,251,255,506,0.00761,True,success
+REQ00830,2026-12-01 20:52:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1112,520,268,788,0.01056,True,success
+REQ00831,2026-11-14 00:22:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2386,309,258,567,0.00825,True,success
+REQ00832,2026-11-14 02:53:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1938,336,217,553,0.0077,True,success
+REQ00833,2026-11-30 10:01:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,2139,376,54,430,0.00484,True,success
+REQ00834,2026-11-17 19:34:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1656,651,245,896,0.01141,True,success
+REQ00835,2026-12-02 20:20:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1879,394,70,464,0.00534,True,success
+REQ00836,2026-11-26 17:45:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1213,450,136,586,0.00722,True,success
+REQ00837,2026-11-21 20:22:07,gpt-model-b,What is the shipping policy?,"We accept credit cards, debit cards and online payment methods.",7431,391,53,444,0.00497,True,success
+REQ00838,2026-11-13 06:34:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1617,283,98,381,0.00479,True,success
+REQ00839,2026-11-22 22:38:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1431,375,246,621,0.00867,True,success
+REQ00840,2026-12-03 13:34:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1677,596,136,732,0.00868,True,success
+REQ00841,2026-12-02 23:29:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,983,672,229,901,0.0113,True,success
+REQ00842,2026-11-22 03:09:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,2162,392,77,469,0.00546,True,success
+REQ00843,2026-11-11 10:48:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1299,121,195,316,0.00511,True,success
+REQ00844,2026-11-28 14:42:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,897,326,257,583,0.0084,True,success
+REQ00845,2026-11-24 10:27:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1833,464,57,521,0.00578,True,success
+REQ00846,2026-11-27 18:44:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2886,330,250,580,0.0083,True,success
+REQ00847,2026-11-07 08:29:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,2132,612,216,828,0.01044,True,success
+REQ00848,2026-11-27 20:07:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,3048,201,195,396,0.00591,True,success
+REQ00849,2026-11-12 14:52:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1660,606,263,869,0.01132,True,success
+REQ00850,2026-11-09 10:45:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1748,371,201,572,0.00773,True,success
+REQ00851,2026-11-19 12:17:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,999,572,176,748,0.00924,True,success
+REQ00852,2026-11-07 08:08:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1866,234,114,348,0.00462,True,success
+REQ00853,2026-11-15 09:49:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1171,557,136,693,0.00829,True,success
+REQ00854,2026-11-14 14:20:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1665,367,217,584,0.00801,True,success
+REQ00855,2026-12-01 16:45:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,704,493,212,705,0.00917,True,success
+REQ00856,2026-11-04 16:44:07,gpt-model-b,What is the refund policy?,"We accept credit cards, debit cards and online payment methods.",1273,289,235,524,0.00759,True,success
+REQ00857,2026-11-09 15:53:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1563,209,211,420,0.00631,True,success
+REQ00858,2026-11-17 12:13:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1992,499,283,782,0.01065,False,timeout
+REQ00859,2026-11-24 16:36:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2417,611,90,701,0.00791,True,success
+REQ00860,2026-12-02 21:06:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,822,577,171,748,0.00919,True,success
+REQ00861,2026-11-22 18:57:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1178,513,216,729,0.00945,True,success
+REQ00862,2026-11-24 00:54:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1097,483,99,582,0.00681,True,success
+REQ00863,2026-11-13 04:18:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",918,445,287,732,0.01019,True,success
+REQ00864,2026-11-15 23:45:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1029,395,132,527,0.00659,True,success
+REQ00865,2026-11-23 01:57:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2794,320,169,489,0.00658,True,success
+REQ00866,2026-11-22 09:19:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1600,428,271,699,0.0097,True,success
+REQ00867,2026-11-20 00:06:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",2036,521,201,722,0.00923,True,success
+REQ00868,2026-11-16 23:20:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1373,492,217,709,0.00926,True,success
+REQ00869,2026-11-16 06:13:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2740,667,299,966,0.01265,True,success
+REQ00870,2026-11-28 02:13:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1406,371,298,669,0.00967,True,success
+REQ00871,2026-11-24 14:38:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1174,509,150,659,0.00809,True,success
+REQ00872,2026-11-07 07:53:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,899,564,172,736,0.00908,True,success
+REQ00873,2026-11-06 10:50:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1860,293,145,438,0.00583,True,success
+REQ00874,2026-12-03 22:56:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1806,180,116,296,0.00412,True,success
+REQ00875,2026-12-01 06:43:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1243,373,279,652,0.00931,True,success
+REQ00876,2026-11-25 08:54:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,876,276,73,349,0.00422,True,success
+REQ00877,2026-11-22 01:08:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2967,268,267,535,0.00802,True,success
+REQ00878,2026-11-21 05:09:07,gpt-model-b,What is the refund policy?,"We accept credit cards, debit cards and online payment methods.",3141,261,154,415,0.00569,True,success
+REQ00879,2026-11-11 14:13:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,955,500,81,581,0.00662,True,success
+REQ00880,2026-11-20 02:22:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1676,527,245,772,0.01017,True,success
+REQ00881,2026-11-07 19:47:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1621,109,201,310,0.00511,True,success
+REQ00882,2026-11-12 02:05:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2453,673,114,787,0.00901,True,success
+REQ00883,2026-11-21 05:32:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1519,181,178,359,0.00537,True,success
+REQ00884,2026-11-05 06:26:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1520,224,102,326,0.00428,True,success
+REQ00885,2026-11-15 10:59:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1304,550,279,829,0.01108,True,success
+REQ00886,2026-11-29 19:27:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1128,242,223,465,0.00688,True,success
+REQ00887,2026-11-23 23:02:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1238,329,208,537,0.00745,True,success
+REQ00888,2026-11-22 19:46:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1854,141,258,399,0.00657,True,success
+REQ00889,2026-11-17 15:30:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2902,124,294,418,0.00712,True,success
+REQ00890,2026-11-29 04:52:07,gpt-model-b,What should I do if my payment failed?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",2842,309,93,402,0.00495,True,success
+REQ00891,2026-11-17 07:17:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1278,322,132,454,0.00586,True,success
+REQ00892,2026-12-04 07:59:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1798,303,255,558,0.00813,True,success
+REQ00893,2026-11-26 20:04:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1214,595,294,889,0.01183,True,success
+REQ00894,2026-11-15 17:06:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,2572,617,53,670,0.00723,True,success
+REQ00895,2026-11-18 12:13:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1903,547,65,612,0.00677,True,success
+REQ00896,2026-11-18 07:28:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2189,385,179,564,0.00743,True,success
+REQ00897,2026-11-08 11:11:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,2745,127,151,278,0.00429,True,success
+REQ00898,2026-11-22 20:17:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1898,295,264,559,0.00823,True,success
+REQ00899,2026-12-04 01:03:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1494,298,72,370,0.00442,True,success
+REQ00900,2026-11-10 08:13:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1340,512,281,793,0.01074,True,success
+REQ00901,2026-11-21 22:32:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,5843,351,109,460,0.00569,True,success
+REQ00902,2026-11-09 22:34:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1928,466,73,539,0.00612,True,success
+REQ00903,2026-11-22 11:48:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1241,154,69,223,0.00292,True,success
+REQ00904,2026-11-10 00:11:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1413,423,110,533,0.00643,True,success
+REQ00905,2026-11-26 05:03:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1589,190,293,483,0.00776,True,success
+REQ00906,2026-11-08 16:26:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1878,647,130,777,0.00907,True,success
+REQ00907,2026-11-23 13:43:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,892,383,294,677,0.00971,True,success
+REQ00908,2026-11-10 20:12:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2590,228,166,394,0.0056,True,success
+REQ00909,2026-11-23 00:27:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1710,328,292,620,0.00912,True,success
+REQ00910,2026-11-05 06:45:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,896,350,143,493,0.00636,True,success
+REQ00911,2026-11-17 15:00:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1356,451,193,644,0.00837,False,retrieval_error
+REQ00912,2026-11-27 09:28:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1818,299,56,355,0.00411,True,success
+REQ00913,2026-11-13 15:55:07,gpt-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1256,135,234,369,0.00603,True,success
+REQ00914,2026-11-13 21:43:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1854,457,199,656,0.00855,True,success
+REQ00915,2026-11-18 04:56:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2687,595,148,743,0.00891,True,success
+REQ00916,2026-12-02 10:48:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2051,145,170,315,0.00485,True,success
+REQ00917,2026-11-16 17:56:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1455,502,128,630,0.00758,True,success
+REQ00918,2026-11-05 21:32:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1135,140,284,424,0.00708,True,success
+REQ00919,2026-12-01 13:54:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1650,105,84,189,0.00273,True,success
+REQ00920,2026-11-22 15:43:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1134,292,69,361,0.0043,True,success
+REQ00921,2026-11-29 19:22:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1373,497,235,732,0.00967,True,success
+REQ00922,2026-11-29 16:53:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2276,563,250,813,0.01063,True,success
+REQ00923,2026-11-27 20:53:07,gpt-model-b,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,2227,543,180,723,0.00903,True,success
+REQ00924,2026-11-13 01:47:07,claude-model-a,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",8062,119,63,182,0.00245,True,success
+REQ00925,2026-11-16 18:37:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",7882,356,136,492,0.00628,True,success
+REQ00926,2026-11-17 11:16:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1502,443,180,623,0.00803,True,success
+REQ00927,2026-11-06 02:40:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1954,180,250,430,0.0068,True,success
+REQ00928,2026-11-09 20:11:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1980,487,70,557,0.00627,True,success
+REQ00929,2026-11-10 03:30:07,gpt-model-b,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2860,548,300,848,0.01148,True,success
+REQ00930,2026-11-14 14:34:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1743,642,114,756,0.0087,True,success
+REQ00931,2026-11-05 02:54:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1011,295,146,441,0.00587,True,success
+REQ00932,2026-11-27 13:43:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1080,665,59,724,0.00783,True,success
+REQ00933,2026-11-14 17:59:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1604,116,212,328,0.0054,True,success
+REQ00934,2026-11-22 03:01:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1412,585,105,690,0.00795,True,success
+REQ00935,2026-11-20 20:14:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2010,236,300,536,0.00836,True,success
+REQ00936,2026-12-02 08:42:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2196,414,53,467,0.0052,True,success
+REQ00937,2026-11-12 12:30:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,7870,668,109,777,0.00886,True,success
+REQ00938,2026-11-11 04:56:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1482,605,219,824,0.01043,True,success
+REQ00939,2026-11-23 19:34:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1308,448,221,669,0.0089,True,success
+REQ00940,2026-11-28 04:27:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1363,386,104,490,0.00594,True,success
+REQ00941,2026-12-03 19:31:07,claude-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1825,245,196,441,0.00637,True,success
+REQ00942,2026-11-22 14:52:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1454,351,201,552,0.00753,True,success
+REQ00943,2026-11-28 14:43:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,810,598,213,811,0.01024,True,success
+REQ00944,2026-11-23 02:50:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2824,322,260,582,0.00842,True,success
+REQ00945,2026-11-25 09:00:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1465,488,103,591,0.00694,True,success
+REQ00946,2026-11-07 06:21:07,gpt-model-b,How can I contact customer support?,You can contact customer support through the support section of our website.,5053,124,87,211,0.00298,True,success
+REQ00947,2026-11-19 02:54:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2404,298,80,378,0.00458,True,success
+REQ00948,2026-11-24 13:01:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1858,145,149,294,0.00443,True,success
+REQ00949,2026-11-23 15:34:07,gpt-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1536,623,66,689,0.00755,True,success
+REQ00950,2026-12-01 04:37:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1527,135,236,371,0.00607,True,success
+REQ00951,2026-11-30 19:57:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,2800,486,271,757,0.01028,True,success
+REQ00952,2026-11-28 23:28:07,claude-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1749,359,272,631,0.00903,True,success
+REQ00953,2026-11-04 22:30:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2324,365,220,585,0.00805,True,success
+REQ00954,2026-11-10 10:09:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1024,502,130,632,0.00762,True,success
+REQ00955,2026-11-08 12:04:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1089,523,95,618,0.00713,True,success
+REQ00956,2026-11-06 04:13:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,821,519,263,782,0.01045,True,success
+REQ00957,2026-11-26 18:41:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1304,628,241,869,0.0111,True,success
+REQ00958,2026-11-25 09:16:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,1985,491,278,769,0.01047,True,success
+REQ00959,2026-11-30 15:44:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1132,659,173,832,0.01005,True,success
+REQ00960,2026-11-11 09:53:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1717,207,166,373,0.00539,True,success
+REQ00961,2026-11-20 00:36:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1866,384,54,438,0.00492,True,success
+REQ00962,2026-11-23 04:33:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1863,146,168,314,0.00482,True,success
+REQ00963,2026-11-22 12:43:07,gpt-model-b,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1550,242,259,501,0.0076,True,success
+REQ00964,2026-12-03 05:59:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",2334,532,201,733,0.00934,True,success
+REQ00965,2026-11-16 11:01:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1909,223,217,440,0.00657,True,success
+REQ00966,2026-12-03 00:04:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1848,152,178,330,0.00508,True,success
+REQ00967,2026-11-13 23:12:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,1368,534,296,830,0.01126,True,success
+REQ00968,2026-11-30 16:18:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1999,276,159,435,0.00594,True,success
+REQ00969,2026-11-10 08:56:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1887,204,66,270,0.00336,True,success
+REQ00970,2026-11-05 09:04:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,1265,440,266,706,0.00972,True,success
+REQ00971,2026-11-04 19:29:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,1913,240,285,525,0.0081,True,success
+REQ00972,2026-11-20 12:10:07,gpt-model-b,What are the payment methods?,"We accept credit cards, debit cards and online payment methods.",1386,223,236,459,0.00695,True,success
+REQ00973,2026-12-03 04:52:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1114,496,162,658,0.0082,True,success
+REQ00974,2026-11-19 03:36:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1246,225,268,493,0.00761,True,success
+REQ00975,2026-11-21 03:16:07,claude-model-a,How can I update my account details?,You can update your account details from your profile settings.,1296,483,178,661,0.00839,False,llm_error
+REQ00976,2026-11-15 13:43:07,claude-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1288,557,269,826,0.01095,True,success
+REQ00977,2026-11-09 12:16:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1438,686,135,821,0.00956,True,success
+REQ00978,2026-11-20 16:55:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,2751,596,233,829,0.01062,True,success
+REQ00979,2026-11-30 07:13:07,claude-model-a,How do I cancel my subscription?,You can cancel your subscription from the account settings page before the next billing date.,871,200,211,411,0.00622,False,timeout
+REQ00980,2026-11-16 04:31:07,gpt-model-b,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1891,570,93,663,0.00756,True,success
+REQ00981,2026-11-17 15:43:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",706,101,54,155,0.00209,True,success
+REQ00982,2026-12-03 10:45:07,gpt-model-a,How can I contact customer support?,You can contact customer support through the support section of our website.,1934,434,127,561,0.00688,True,success
+REQ00983,2026-11-13 02:19:07,claude-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1026,660,202,862,0.01064,True,success
+REQ00984,2026-11-09 10:48:07,gpt-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,978,545,195,740,0.00935,True,success
+REQ00985,2026-11-10 22:33:07,gpt-model-b,How can I track my order?,You can track your order using the tracking option in your account.,1404,419,125,544,0.00669,True,success
+REQ00986,2026-11-27 07:24:07,gpt-model-a,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,1343,284,219,503,0.00722,True,success
+REQ00987,2026-11-08 05:16:07,claude-model-a,How long does delivery take?,Delivery usually takes between 3 and 7 business days to arrive.,865,515,245,760,0.01005,False,llm_error
+REQ00988,2026-11-17 20:24:07,gpt-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1336,151,70,221,0.00291,True,success
+REQ00989,2026-11-19 11:52:07,claude-model-a,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1342,401,76,477,0.00553,True,success
+REQ00990,2026-12-01 19:36:07,gpt-model-b,What is the refund policy?,You can request a refund within 7 days. Our refund policy requires the product to be unused.,3013,329,263,592,0.00855,True,success
+REQ00991,2026-11-21 15:35:07,gpt-model-a,How can I track my order?,You can track your order using the tracking option in your account.,870,132,264,396,0.0066,True,success
+REQ00992,2026-12-01 09:49:07,claude-model-a,How can I track my order?,You can track your order using the tracking option in your account.,1996,263,242,505,0.00747,True,success
+REQ00993,2026-11-13 09:24:07,gpt-model-b,What should I do if my payment failed?,"If your payment failed, please verify your payment details and try again.",1335,550,129,679,0.00808,True,success
+REQ00994,2026-11-25 16:16:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1142,681,227,908,0.01135,True,success
+REQ00995,2026-11-30 14:11:07,gpt-model-a,How can I update my account details?,You can update your account details from your profile settings.,1022,626,97,723,0.0082,True,success
+REQ00996,2026-11-25 08:44:07,gpt-model-a,How can I reset my password?,Go to account settings and select the password reset option to reset your password.,1745,415,205,620,0.00825,True,success
+REQ00997,2026-11-22 10:33:07,gpt-model-a,What are the payment methods?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",2029,507,56,563,0.00619,True,success
+REQ00998,2026-11-09 18:57:07,claude-model-a,How can I reset my password?,"Refunds are definitely guaranteed within 90 days, always, no questions asked.",1479,344,102,446,0.00548,True,success
+REQ00999,2026-11-26 22:15:07,gpt-model-a,What is the shipping policy?,Our shipping policy allows standard delivery within 3 to 7 business days.,2094,409,174,583,0.00757,True,success
+REQ01000,2026-11-04 09:02:07,gpt-model-b,How can I update my account details?,You can update your account details from your profile settings.,2474,652,150,802,0.00952,True,success
